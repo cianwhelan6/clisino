@@ -28,12 +28,6 @@ class Column(object):
         self.tail = self.head
       i += 1
 
-class Spinner(object):
-  def __init__(self):
-    num = random.randrange(9) + 1
-
-
-
 # SYMBOLS: @ # ? & % $ 7
 
 symbols = {
